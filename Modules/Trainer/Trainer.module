@@ -1,0 +1,14 @@
+{
+    "IsEnabled": true,
+    "Name": "Trainer",
+    "Version": "1.0.0.0",
+    "Dependencies": [],
+    "Assemblies":
+    [
+        {
+            "Path": "/Trainer.dll",
+            "Role": "Client",
+            "Load_As_Byte_Array": true
+        }
+    ]
+}
